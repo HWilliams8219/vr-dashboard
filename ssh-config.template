@@ -1,0 +1,32 @@
+# SSH Config Template — VR Dashboard Server
+# Copy this file to ~/.ssh/config (or append to an existing one)
+# Replace all <PLACEHOLDER> values with your actual settings
+
+Host vr-dashboard
+    # Friendly alias used in `ssh vr-dashboard` commands
+    HostName <SERVER_IP_OR_HOSTNAME>
+    # e.g. 203.0.113.42  or  dashboard.example.com
+
+    User <SSH_USERNAME>
+    # e.g. ubuntu, admin, deploy
+
+    Port 22
+    # Change if your server uses a non-standard SSH port
+
+    IdentityFile ~/.ssh/<YOUR_PRIVATE_KEY>
+    # e.g. ~/.ssh/id_ed25519  or  ~/.ssh/id_rsa
+
+    # Keep the connection alive while idle
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+    # Optional: forward your local SSH agent (useful for git operations on server)
+    # ForwardAgent yes
+
+# ---------------------------------------------------------------------------
+# Usage after copying to ~/.ssh/config:
+#
+#   ssh vr-dashboard              — open a shell
+#   scp file vr-dashboard:~/app   — deploy a file
+#   ssh vr-dashboard 'npm start'  — run a remote command
+# ---------------------------------------------------------------------------
