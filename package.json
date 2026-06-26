@@ -1,0 +1,12 @@
+{
+  "name": "vr-dashboard",
+  "version": "1.0.0",
+  "description": "A simple productivity dashboard with a Node.js HTTP server",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

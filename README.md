@@ -7,7 +7,8 @@ A simple productivity dashboard with a Node.js HTTP server.
 Install dependencies (none required) and start the server:
 
 ```bash
-node server.mjs
+npm start
+# or directly: node server.mjs
 ```
 
 Then open `dashboard.html` in your browser.
