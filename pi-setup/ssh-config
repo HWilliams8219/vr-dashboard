@@ -1,0 +1,11 @@
+# Add this block to ~/.ssh/config on any machine that has Tailscale installed.
+# Replace 'house-pi' with your Pi's actual Tailscale hostname (run `tailscale status` on the Pi).
+# Replace 'pi' with your Pi's username if different.
+
+Host house-pi
+    HostName house-pi          # or use the Tailscale IP shown after running setup.sh
+    User pi
+    IdentityFile ~/.ssh/id_ed25519
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    StrictHostKeyChecking accept-new
